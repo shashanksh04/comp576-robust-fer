@@ -1,6 +1,6 @@
 # Robust Facial Expression Classification
 
-COMP 576, Rice University. Team: Shashank, Ethan Sim, Sai Teja.
+COMP 576, Rice University. Team: Shashank, Ethan Sim, Sai Teja Manchala.
 
 This repository contains source code, tests, and dependency requirements for comparing A (small CNN from scratch), B (ImageNet MobileNetV2), and C (the same pretrained model with brightness, blur, and random-erasing augmentation). The three core source files match the frozen experiment code. Dataset images, notebooks, checkpoints, manifests, and experiment outputs are excluded from this public repository.
 
