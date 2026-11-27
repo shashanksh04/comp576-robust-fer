@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.venv/
+*.pt
+*.zip
+*.csv
+*.json
+*.ipynb
+FER Dataset/
+prepared_v1/
+runs_v1/
+smoke_runs/
+.env
+.DS_Store
